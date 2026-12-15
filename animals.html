@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>My Animal Safari</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+
+    <style>
+        body {
+            position: relative;
+        }
+
+        .carousel-item {
+            height: 200px;
+            text-align: center;
+            padding: 70px;
+            color: white;
+            font-size: 25px;            
+        }
+
+        .forest {
+            background-color: green;
+        }
+
+        .desert {
+            background-color: orange;
+        }       
+
+        .ocean {
+            background-color: blue;
+        }
+
+        .section {
+            height: 300px;
+            padding: 80px;
+        }
+    </style>
+
+    </head>
+
+<body data-spy="scroll" data-target="#menu" data-offset="60">
+    
+    <!-- Carousel -->
+    <div id="myCarousel" class="carousel slide" data-ride="carousel">
+
+        <!-- Carousel Items -->
+         <div class="carousel-inner">
+
+            <div class="carousel-item forest active">
+                    Forest Safari
+            </div>
+
+            <div class="carousel-item desert">
+                    Desert Safari
+            </div>
+
+            <div class="carousel-item ocean">
+                    Ocean Safari    
+            </div>
+
+        </div>
+
+        <!-- Carousel Controls -->
+        <a class="carousel-control-prev" href="#myCarousel" data-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </a>
+
+        <a class="carousel-control-next" href="#myCarousel" data-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </a>
+
+    </div>
+
+    <!-- Carousel Controls -->
+     <a class="carousel-control-prev" href="#myCarousel" data-slide="prev">
+        <span class="carousel-control-prev-icon"></span>    
+        </a>
+
+        <a class="carousel-control-next" href="#myCarousel" data-slide="next">
+            <span class="carousel-control-next-icon"></span>    
+        </a>
+
+    </div>
+
+    <!-- Scrollspy Navigation -->
+     <nav id="menu" class="navbar" navbar-dark bg-dark sticky-top">
+        <ul class="navbar-nav flex-row">
+            <li class="nav-item mr-3">
+                <a class="nav-link" href="#forest">Forest</a>
+            </li>
+
+            <li class="nav-item mr-3">
+                <a class="nav-link" href="#desert">Desert</a>
+            </li>
+
+            <li class="nav-item mr-3">
+                <a class="nav-link" href="#ocean">Ocean</a> 
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Sections-->
+     <div id="forest" class="section" style="background: honeydew;">
+        <h2>Forest Safari</h2>
+        <p>See Tigers and Elephants</p>
+     </div>
+
+    <div id="ocean" class="section" style="background:aliceblue;">
+        <h2>Ocean Safari</h2>
+        <p>See Dolphins and Sharks</p>
+    </div>
+
+    <div id="desert" class="section" style="background: lightyellow;">
+        <h2>Desert Safari</h2>
+        <p>See Camels and Foxes</p>
+    </div>
+
+
+
+
+
+            
